@@ -16,9 +16,9 @@
     <td width="65%">
       <ul>
         <li>🔭 Atualmente, estou no Bootcamp da <strong>Generation</strong>!</li>
-        <li>🌱 No momento, estou a focar os meus estudos em <strong>Análise de Dados</strong>.</li>
+        <li>🌱 No momento, estou a focar os meus estudos em <strong>Análise de Dados</strong>, incluindo <strong>SQL</strong> e <strong>MySQL Workbench</strong>.</li>
         <li>🤝 Estou em busca de colaborações para entender mais sobre códigos, boas práticas e ferramentas.</li>
-        <li>💻 Preciso de ajuda com <strong>Python, GitHub, VS Code, Notebook Jupyter</strong> e todas as ferramentas possíveis para Análise de Dados.</li>
+        <li>💻 Preciso de ajuda com <strong>Python, SQL, MySQL Workbench, GitHub, VS Code, Notebook Jupyter</strong> e todas as ferramentas possíveis para Análise de Dados.</li>
         <li>🏳️‍⚧️ Pronomes: Ela/Dela</li>
         <li>⚡ Curiosidade: Gosto de jogar video-games e cantar por hobby.</li>
       </ul>
@@ -30,12 +30,13 @@
 
 ### 📁 Projetos em Destaque
 
-> Explore o repositório central **[projetos_ad05](https://github.com/josianefsousa/projetos_ad05)** que reúne os trabalhos práticos do meu Bootcamp de Análise de Dados:
+> Explore o repositório central **[projetos_ad05](https://github.com/josianefsousa/projetos_ad05)** que reúne os trabalhos práticos do meu Bootcamp de Análise de Dados, e acompanhe também meus estudos de banco de dados em **[SQL](https://github.com/josianefsousa/SQL)**:
 
 | 🚀 Projeto | 📝 Descrição | 🔗 Acesso |
 | :--- | :--- | :--- |
 | **Calculadora Python** | Calculadora interativa em terminal com suporte a cálculo contínuo, interface visual personalizada e análise matemática (par/ímpar, inteiro/decimal). | [Ver Pasta](https://github.com/josianefsousa/projetos_ad05/tree/main/atividade_calculadora) |
 | **Streaming de Filmes** | Modelagem e análise exploratória de dados desenvolvida com Python e Jupyter Notebook. | [Ver Pasta](https://github.com/josianefsousa/projetos_ad05/tree/main/streaming_de_filmes) |
+| **Estudos de SQL (`db_vendas`)** | Anotações comentadas, consultas, filtros, agregações e exercícios práticos em SQL no MySQL Workbench. | [Ver Repositório](https://github.com/josianefsousa/SQL) |
 
 ---
 
@@ -70,6 +71,8 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL Workbench" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -99,7 +102,8 @@
 
 | Categoria | Tecnologias / Ferramentas |
 | :--- | :--- |
-| **Linguagem** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Linguagens** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Bancos de Dados** | ![MySQL Workbench](https://img.shields.io/badge/MySQL_Workbench-4479A1?style=flat-square&logo=mysql&logoColor=white) |
 | **Manipulação & Análise** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) |
 | **Controle de Versão** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
 | **Ambiente** | ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white) |
