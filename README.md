@@ -15,12 +15,12 @@
     </td>
     <td width="65%">
       <ul>
-        <li>🔭 Atualmente, estou no Bootcamp da <strong>Generation</strong>!</li>
-        <li>🌱 No momento, estou a focar os meus estudos em <strong>Análise de Dados</strong>, incluindo <strong>SQL</strong> e <strong>MySQL Workbench</strong>.</li>
-        <li>🤝 Estou em busca de colaborações para entender mais sobre códigos, boas práticas e ferramentas.</li>
-        <li>💻 Preciso de ajuda com <strong>Python, SQL, MySQL Workbench, GitHub, VS Code, Notebook Jupyter</strong> e todas as ferramentas possíveis para Análise de Dados.</li>
+        <li>🔭 Atualmente participando do Bootcamp da <strong>Generation</strong>!</li>
+        <li>🌱 Focando meus estudos em <strong>Análise de Dados</strong>, com prática constante em <strong>SQL</strong>, <strong>MySQL Workbench</strong> e <strong>Python</strong>.</li>
+        <li>🤝 Aberta a colaborações e trocas para evoluir em códigos, modelagem de dados, boas práticas e ferramentas.</li>
+        <li>💻 Explorando e aprofundando <strong>Python, Pandas, NumPy, SQL, MySQL Workbench, Git, GitHub, VS Code</strong> e <strong>Jupyter Notebook</strong>.</li>
         <li>🏳️‍⚧️ Pronomes: Ela/Dela</li>
-        <li>⚡ Curiosidade: Gosto de jogar video-games e cantar por hobby.</li>
+        <li>⚡ Curiosidade: Gosto de jogar videogame e cantar por hobby.</li>
       </ul>
     </td>
   </tr>
@@ -30,13 +30,13 @@
 
 ### 📁 Projetos em Destaque
 
-> Explore o repositório central **[projetos_ad05](https://github.com/josianefsousa/projetos_ad05)** que reúne os trabalhos práticos do meu Bootcamp de Análise de Dados, e acompanhe também meus estudos de banco de dados em **[SQL](https://github.com/josianefsousa/SQL)**:
+> Explore o repositório central **[projetos_ad05](https://github.com/josianefsousa/projetos_ad05)** com os trabalhos práticos do Bootcamp de Análise de Dados, e acompanhe meus estudos de banco de dados em **[SQL](https://github.com/josianefsousa/SQL)**:
 
 | 🚀 Projeto | 📝 Descrição | 🔗 Acesso |
 | :--- | :--- | :--- |
 | **Calculadora Python** | Calculadora interativa em terminal com suporte a cálculo contínuo, interface visual personalizada e análise matemática (par/ímpar, inteiro/decimal). | [Ver Pasta](https://github.com/josianefsousa/projetos_ad05/tree/main/atividade_calculadora) |
 | **Streaming de Filmes** | Modelagem e análise exploratória de dados desenvolvida com Python e Jupyter Notebook. | [Ver Pasta](https://github.com/josianefsousa/projetos_ad05/tree/main/streaming_de_filmes) |
-| **Estudos de SQL (`db_vendas`)** | Anotações comentadas, consultas, filtros, agregações e exercícios práticos em SQL no MySQL Workbench. | [Ver Repositório](https://github.com/josianefsousa/SQL) |
+| **Estudos de SQL (`db_vendas`)** | Scripts comentados, consultas, filtros, agregações, `JOIN`s, `CASE`, subconsultas, CTEs e `ROW_NUMBER()` sobre a base **Compre+** (*Star Schema*) no MySQL Workbench. | [Ver Repositório](https://github.com/josianefsousa/SQL) |
 
 ---
 
@@ -71,6 +71,8 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL Workbench" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
@@ -81,14 +83,14 @@
 
 ---
 
-### 📊 Conecte-se comigo
+### 📫 Conecte-se comigo
 
 <div align="center">
   <a href="https://linkedin.com/in/josianefsousa" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:josianef.sousa@outlook.com">
-    <img src="https://img.shields.io/badge/E-mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+    <img src="https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="E-mail" />
   </a>
 </div>
 
@@ -97,8 +99,6 @@
 ### 🧠 O que estou aprendendo / Habilidades
 
 <div align="center">
-
----
 
 | Categoria | Tecnologias / Ferramentas |
 | :--- | :--- |
@@ -110,7 +110,7 @@
 
 </div>
 
-> "A persistência é o caminho do êxito." — Atualmente construindo a minha base em análise de dados e explorando o universo da programação passo a passo. 📊✨
+> "A persistência é o caminho do êxito." — Construindo minha base em análise de dados e explorando o universo da programação passo a passo. 📊✨
 
 <div align="center">
   <img src="https://img.shields.io/badge/Foco-Análise_de_Dados-blueviolet?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Foco" />
